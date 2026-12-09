@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "amirali-mob-info",
+  "version": "${version}",
+  "name": "Amirali Mob Info",
+  "description": "A simple informational nearby-mob readout for Meteor Client.",
+  "authors": ["Amirali"],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.amirali.mobinfo.AmiraliMobInfo"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "meteor-client": ">=0.26.0"
+  }
+}
