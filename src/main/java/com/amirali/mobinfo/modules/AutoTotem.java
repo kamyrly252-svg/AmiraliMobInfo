@@ -42,4 +42,4 @@ import net.minecraft.world.item.Items;
    InvUtils.move().from(totem.slot()).toOffhand();
 
   }
-  } این مال auto totem
+  } auto totem
