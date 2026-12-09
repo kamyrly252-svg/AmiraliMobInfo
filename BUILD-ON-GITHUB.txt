@@ -1,0 +1,9 @@
+Build on GitHub Actions (no laptop required)
+
+1. Create a GitHub repository named AmiraliMobInfo.
+2. Upload the CONTENTS of this project folder to the repository root (build.gradle.kts must be at the root).
+3. Open the Actions tab. If GitHub asks, enable Actions for the repository.
+4. Choose "Build AmiraliMobInfo" and press "Run workflow" (or push to main).
+5. Open the completed run and download the artifact named "AmiraliMobInfo-JAR".
+
+This workflow attempts a Java 21 / Gradle 8.12 build. The project has not yet been verified to compile against the exact Meteor 1.21.11 API; inspect the build log if it fails. A successful build artifact is not a guarantee of in-game compatibility until tested.
